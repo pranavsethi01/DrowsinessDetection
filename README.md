@@ -9,8 +9,6 @@ Drowsy driving is a major cause of road accidents globally. This project introdu
 
 The system leverages **Eye Aspect Ratio (EAR)** and **Mouth Aspect Ratio (MAR)** for precise classification and alerts drivers to prevent accidents. 
 
-📄 **Read our full research paper here:**  
-🔗 [AI-Powered Drowsiness and Yawning Detection for Proactive Driver Safety](https://www.researchgate.net/publication/387274245_AI-Powered_Drowsiness_and_Yawning_Detection_for_Proactive_Driver_Safety)
 
 ---
 
